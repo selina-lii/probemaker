@@ -1,0 +1,41 @@
+.pm { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.pm-error { color: #e45756; padding: 6px 12px; cursor: pointer; word-break: break-all; }
+.pm-probes { flex: 1; display: flex; gap: 16px; padding: 12px; min-height: 0; }
+.pm-list { width: 340px; display: flex; flex-direction: column; gap: 6px; min-height: 0; }
+.pm-scroll { flex: 1; overflow: auto; display: flex; flex-direction: column; gap: 2px; }
+.pm-scroll button { text-align: left; border-color: transparent; background: none; }
+.pm-scroll button.on { background: var(--accent); color: #fff; }
+.pm-maker { opacity: 0.6; font-size: 11px; }
+.pm-detail { flex: 1; display: flex; flex-direction: column; gap: 8px; min-width: 0; max-width: 660px; }
+.pm-detail label { display: flex; gap: 8px; align-items: center; }
+.pm-detail label input, .pm-detail label select { flex: 1; }
+.pm-probe { height: 55vh; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.pm-probe polygon { fill: var(--chip); stroke: var(--muted); stroke-width: 2; }
+.pm-saved { color: var(--muted); word-break: break-all; }
+.pm-editor { display: contents; }
+.pm-dims { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; min-height: 28px; }
+.pm-dims label { display: flex; gap: 6px; align-items: center; }
+.pm-dims input { width: 70px; }
+.pm-note { color: var(--muted); font-size: 12px; }
+.pm-scroll button { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex-shrink: 0; }
+.pm-canvas { outline: none; cursor: crosshair; }
+.pm-canvas pattern circle { fill: var(--muted); }
+.pm-site { cursor: grab; }
+.pm-copy { fill: var(--muted); opacity: 0.5; pointer-events: none; }
+.pm-edit { stroke: var(--line); }
+.pm-list[hidden] { display: none; }
+.editing .pm-detail { max-width: none; }
+.editing .pm-probe { flex: 1; height: auto; min-height: 300px; }
+.pm-outline { fill: none; stroke: var(--fg); stroke-width: 2; vector-effect: non-scaling-stroke; pointer-events: none; }
+.pm-outline.copy { stroke: var(--muted); opacity: 0.6; }
+.pm-corner { fill: var(--panel); stroke: var(--fg); stroke-width: 1.5; vector-effect: non-scaling-stroke; cursor: grab; }
+.pm-corner.on { fill: #e45756; }
+.seg button.on { background: var(--accent); color: #fff; }
+.pm-dims label input { flex: none; width: 64px; }
+.pm-ch { font-size: 7px; fill: var(--fg); dominant-baseline: middle; pointer-events: none; }
+.pm-site circle { fill: #4c78a8; }
+.pm-site.on circle { fill: #f58518; }
+.pm-site.twice circle { fill: #e45756; }
+.pm-copy circle { fill: var(--muted); }
+.pm-bad { color: #e45756; }
+.pm-list .pm-dims input { flex: 1; width: auto; }

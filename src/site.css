@@ -1,0 +1,44 @@
+/* the standalone page's theme: inside neuromap the app's own applies */
+:root {
+  --bg: #f4f2ee;
+  --panel: #ffffff;
+  --fg: #23252a;
+  --muted: #7a7f88;
+  --line: #e3e0da;
+  --accent: #3a6df0;
+  --chip: #efece6;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171b;
+    --panel: #1c1f24;
+    --fg: #e6e7ea;
+    --muted: #8b919c;
+    --line: #2c3037;
+    --accent: #7aa2ff;
+    --chip: #262a31;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body { background: var(--bg); color: var(--fg); font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Inter", sans-serif; }
+button, select, input { font: inherit; color: inherit; }
+select, input { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; }
+button { background: var(--chip); border: 1px solid var(--line); border-radius: 6px; padding: 3px 9px; cursor: pointer; }
+button:disabled { opacity: 0.4; cursor: default; }
+.menu-sec-title { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 4px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; }
+.seg button { border: 0; border-radius: 0; background: transparent; }
+.seg button.on { background: var(--accent); color: #fff; }
+.seg.small { margin: 6px 0; }
+.chip { display: inline-flex; align-items: center; gap: 5px; border-radius: 999px; opacity: 0.45; }
+.chip.on { opacity: 1; }
+.chip i { width: 14px; height: 4px; border-radius: 2px; background: var(--c); }
+.chip.plain.on { background: var(--accent); color: #fff; border-color: transparent; }
+
+.splash { flex: 1; display: grid; place-items: center; color: var(--muted); font-size: 15px; }
+#root { display: flex; flex-direction: column; }
+header { padding: 10px 12px 0; display: flex; gap: 12px; align-items: baseline; }
+header b { font-size: 15px; }
